@@ -1,5 +1,9 @@
 Welcome to the CV-ASP-Core wiki!
 
+# Data
+* [Data model](https://github.com/AlexScotte/CV-ASP-Core/wiki/Data-Model)
+* [Web API](https://github.com/AlexScotte/CV-ASP-Core/wiki/Web-API)
+
 # Website structure
 - [Website structure](https://github.com/AlexScotte/CV-ASP-Core/wiki/Website-structure)
 
